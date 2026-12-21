@@ -1,66 +1,119 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page</title>
+    <title>Eläinsuoja Tassula</title>
     <style>
-        body {
-            background-color: #1e2b42;
-            color: #f5efe0;
-        }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        font-family: system-ui, sans-serif;
+        background-color: #1e2b42;
+        color: #f5efe0;
+      }
 
-    .site-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 16px 24px;
-      background-color: #f2b544;
-      color: #f5efe0;
-    }
+        main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center; 
+        align-items: center;
+        text-align: center;
+        max-width: 680px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 40px 24px;
+        box-sizing: border-box;
+      }
 
-    .site-header nav a {
-      color: inherit;
-      text-decoration: none;
-      margin-left: 20px;
-    }
+      .highlight {
+        color: #f2b544;
+      }
 
-    .site-footer {
-      padding: 16px 24px;
-      background-color: #f2b544;
-      color: #f5efe0;
-      text-align: center;
-    }
+      .site-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 24px;
+        background-color: #0c1b30;
+        color: #f2b544;
+      }
 
-    .site-footer nav a {
-      color: inherit;
-      text-decoration: none;
-      margin-left: 20px;
-    }
-    
+      .site-header h1 {
+        margin: 0;
+      }
+
+      .site-header ul,
+      .site-footer ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .site-header nav a,
+      .site-footer nav a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .site-header nav a:hover,
+      .site-footer nav a:hover {
+        text-decoration: underline;
+      }
+
+      .site-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px 24px;
+        background-color: #0c1b30;
+        color: #f2b544;
+      }
+
+      .site-footer p {
+        margin: 0;
+      }
     </style>
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <h1>Tassula</h1>
-        <nav>
+        <nav aria-label="Primary">
             <ul>
+                <li><a href="index.html">Etusivu</a></li>
                 <li><a href="listing.html">Eläimet</a></li>
                 <li><a href="about.html">Meistä</a></li>
                 <li><a href="contact.html">Yhteystiedot</a></li>
             </ul>
         </nav>
     </header>
-    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-    <footer>
+
+    <main>
+        <h1><span class="highlight">Tervetuloa Tassulaan!</span></h1>
+        <p>Tassula on vapaaehtoisvoimin toimiva eläinsuoja Seinäjoella. Me uskomme kaikkien eläinten ansaitsevan parhaan mahdollisen elämän! Löytyisikö sinun luotasi turvallinen koti seuraavalle eläimelle?</p>
+        <h3><a href="contact.html">Yhteystiedot</a>
+                <a href="listing.html">Eläimet</a></h3>
+
+    </main>
+
+    <footer class="site-footer">
         <p>&copy; 2026 Tassula. All rights reserved.</p>
-            <nav>
-                <ul>
-                    <li><a href="listing.html">Eläimet</a></li>
-                    <li><a href="about.html">Meistä</a></li>
-                    <li><a href="contact.html">Yhteystiedot</a></li>
-                </ul>
-            </nav>
+        <nav aria-label="Footer">
+            <ul>
+                <li><p>Osoite</p></li>
+                <li><p>Aukioloaika</p></li>
+                <li><p>Puhelin</p></li>
+                <li><p>Osoite</p></li>
+            </ul>
+        </nav>
     </footer>
 </body>
 </html>
