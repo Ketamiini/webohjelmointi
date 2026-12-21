@@ -1,0 +1,1 @@
+kysyin tekoälyltä yleisesti apua html-koodin kanssa. muunmuassa "opeta minulle kuinka footer ja header tehdään". liitin tekoälylle myös luentomateriaalin, ja kysyin selventäviä kysymyksiä esim. tehtäväpalautuksen vaatimuksista ja githubin käytöstä.
